@@ -9,4 +9,17 @@ Using the Medikinesis app, you may:
 This page contains a detailed manual of the app.
 
 ## Ask a doctor
-This section of the app is  
+This section of the app is used to send photos, symptoms and a description to the doctor.
+
+Click on the camera button, and click your photos.  
+The photos will be uploaded automatically.  
+
+***PLACEHOLDER FOR SYMPTOMS. TODO GIVE DESCRIPTION***
+
+The next page is the description page. This is optional. You may give a detailed description of you disease and send it to the doctor for further treatment.
+
+## 
+
+
+
+
